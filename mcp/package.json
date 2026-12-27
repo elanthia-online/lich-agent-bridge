@@ -14,7 +14,7 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@typescript/typescript6": "^6.0.2",
     "express": "^5.3.0",
     "isolated-vm": "^7.0.3",
